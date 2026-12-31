@@ -1,0 +1,17 @@
+{
+  "name": "hidden-leaf-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial fan theme for the Claude Code desktop app: a ninja village at sunset under a rock cliff, with swirling leaves and a training ground that takes a thrown star when you press, fan art after the mood of Naruto."
+  },
+  "plugins": [
+    {
+      "name": "hidden-leaf-live",
+      "source": "./",
+      "description": "An unofficial fan theme: a ninja village at sunset under a rock cliff, with swirling leaves and a training ground that takes a thrown star when you press, fan art after the mood of Naruto."
+    }
+  ]
+}

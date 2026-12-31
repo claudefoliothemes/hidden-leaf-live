@@ -1,0 +1,24 @@
+{
+  "name": "hidden-leaf-live",
+  "version": "0.1.0",
+  "description": "An unofficial Naruto fan theme, not affiliated with Shueisha, Pierrot, or Viz Media, and all of the art is original: a ninja village at sunset under a great rock cliff, drawn live on your graphics card. Left of the chat is a training ground at the forest's edge, with three wooden posts bound in rope, a round straw target with two throwing knives in it, and tall trees round a low sun. Right of the chat the village climbs to the foot of the cliff: tiled roofs and round ones, water tanks, power lines, wooden scaffolding up the rock, and a ramen stall in the corner with its paper lantern lit and a bowl steaming on the counter. Green leaves ride the wind across all of it in loose spirals. Move the pointer and they bend round it, and a ring of them circles it. Press to throw: a star spins in from the left and sticks in the nearest post or the target, and where you pressed a puff of white smoke clears to show a short log dropping to the ground. The stars stay a while, then fade, and now and then the village throws one of its own. There are no characters, emblems, or lettering from the series in it. With quiet sound: evening wind in the leaves, a few plucked notes, and a soft knock when you press.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/hidden-leaf-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "fan-theme",
+    "anime",
+    "ninja",
+    "village",
+    "sunset",
+    "leaves",
+    "live",
+    "shader"
+  ],
+  "repository": "https://github.com/claudefoliothemes/hidden-leaf-live"
+}
